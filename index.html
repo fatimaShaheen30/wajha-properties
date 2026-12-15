@@ -242,7 +242,8 @@
   @media (max-width:820px){
     .filters{position:static}
     .pd__panel{grid-template-columns:1fr;grid-template-rows:auto auto auto;max-height:94vh;overflow:auto}
-    .pd__gallery,.pd__body{overflow:visible}
+    .pd__gallery,.pd__body{overflow:visible;grid-row:auto}
+    .pd__gallery{order:2}.pd__body{order:3}
     .pd__main{aspect-ratio:16/10}
     .pd__facts{grid-template-columns:1fr 1fr}
   }

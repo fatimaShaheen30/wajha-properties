@@ -793,7 +793,7 @@
     currentId=id;
     pdWhere.textContent=L.where;
     pdTitle.textContent=L.title;
-    pdPrice.innerHTML=L.price+'<small>'+L.sub+'</small>';
+    pdPrice.innerHTML=L.price+' <small>'+L.sub+'</small>';
     pdDesc.textContent=L.desc;
     pdFacts.innerHTML=L.facts.map(function(f){return '<div><dt>'+f[0]+'</dt><dd>'+f[1]+'</dd></div>';}).join('');
     pdNote.textContent=L.note;

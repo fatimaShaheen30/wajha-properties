@@ -227,6 +227,7 @@
   .pd__thumbs button{padding:0;border:1px solid transparent;background:none;cursor:pointer}
   .pd__thumbs img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
   .pd__thumbs button[aria-current="true"]{border-color:var(--forest)}
+  .pd__stock{font-size:.66rem;line-height:1.4;color:var(--ink-mute);margin:.1rem 0 0}
   .pd__body{grid-row:2;padding:clamp(1rem,2vw,1.7rem);display:flex;flex-direction:column;gap:.55rem;overflow:auto;min-height:0}
   .pd__body h2{font-size:clamp(1.5rem,2.6vw,2.1rem);line-height:1.1;margin:.1rem 0 .2rem}
   .pd__price{font-family:var(--serif);font-size:1.7rem;line-height:1}
@@ -743,9 +744,9 @@
       desc:'A standalone house on a palm-lined street in Beverly Hills, two floors and a roof, with a garden on three sides. Family-owned since it was built and never rented out.',
       facts:[['Plot','480 m²'],['Built area','340 m²'],['Floors','Two plus roof'],['Garden','Three sides'],['Parking','Driveway for two cars'],['Price per m²','EGP 66,200'],['Service charge','EGP 1,800 a month'],['Year built','2007']],
       note:'The garden is established, not new turf. The kitchen is the one room that needs money.',
-      photos:[['16696093','pexels-photo-16696093/free-photo-of-palm-trees-in-front-of-a-luxurious-residential-building-with-carved-details.jpeg','The carved facade of a residential building behind palm trees.'],
-              ['7031406','pexels-photo-7031406.jpeg','A modern villa with a pool and a paved terrace.'],
-              ['259962','pexels-photo-259962.jpeg','A wide living room with wooden floors and windows along one wall.']]},
+      photos:[['7031406','pexels-photo-7031406.jpeg','A modern villa with a pool and a paved terrace.'],
+              ['259962','pexels-photo-259962.jpeg','A wide living room with wooden floors and windows along one wall.'],
+              ['106399','pexels-photo-106399.jpeg','A two-storey house with a driveway and a lawn in front.']]},
     l5:{where:'Maadi · Sarayat',title:'Two-bedroom on a quiet street',price:'EGP 6,950,000',sub:'Second floor',
       desc:'A straightforward two-bedroom on a side street in Sarayat, second floor of a small building with four flats. South-facing balcony, and the roof is shared between the four owners.',
       facts:[['Floor','Second of four'],['Built','2004'],['Balcony','5 m²'],['Lift','Yes'],['Parking','On the street'],['Price per m²','EGP 58,900'],['Service charge','EGP 250 a month'],['Roof','Shared']],
@@ -767,7 +768,7 @@
   pd.innerHTML='<div class="pd__scrim" data-close></div>'
     +'<div class="pd__panel" role="dialog" aria-modal="true" aria-labelledby="pd-title" aria-describedby="pd-desc">'
     +'<button class="pd__close" type="button" data-close aria-label="Close the listing">&#215;</button>'
-    +'<div class="pd__gallery"><img class="pd__main" id="pd-main" alt="" width="900" height="675" decoding="async"><div class="pd__thumbs" id="pd-thumbs"></div></div>'
+    +'<div class="pd__gallery"><img class="pd__main" id="pd-main" alt="" width="900" height="675" decoding="async"><div class="pd__thumbs" id="pd-thumbs"></div><p class="pd__stock">Stock photographs standing in for the property. The real listing would carry its own.</p></div>'
     +'<div class="pd__body"><p class="card-area" id="pd-where"></p><h2 id="pd-title"></h2>'
     +'<p class="pd__price" id="pd-price"></p><p class="pd__desc" id="pd-desc"></p>'
     +'<dl class="pd__facts" id="pd-facts"></dl><p class="pd__note" id="pd-note"></p>'

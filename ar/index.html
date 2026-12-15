@@ -1,0 +1,875 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>وجهة العقارية — شقق وفيلات في القاهرة بأسعار معلنة</title>
+<meta name="description" content="وجهة العقارية تعرض شققاً ودوبلكسات وفيلات في المعادي والزمالك والقاهرة الجديدة والشيخ زايد، بالسعر والمساحة والدور معلنة من البداية. معاينات طوال أيام الأسبوع.">
+<meta name="theme-color" content="#f6f2e8">
+<meta property="og:title" content="وجهة العقارية — منازل في القاهرة">
+<meta property="og:description" content="ست وحدات معروضة في المعادي والزمالك والقاهرة الجديدة والشيخ زايد. السعر والمساحة والدور معلنة من البداية.">
+<meta property="og:type" content="website">
+<link rel="alternate" hreflang="ar" href="https://fatimashaheen30.github.io/wajha-properties/ar/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230e2a24'/%3E%3Cpath d='M16 6 27 15v11H5V15z' fill='none' stroke='%23e8ddc6' stroke-width='1.7' stroke-linejoin='round'/%3E%3Cpath d='M12.5 26v-7h7v7' fill='none' stroke='%23b5562f' stroke-width='1.7'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=Instrument+Serif:ital@0;1&family=Amiri:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --cream:#f6f2e8;
+    --cream-2:#efe9db;
+    --forest:#0e2a24;
+    --forest-2:#16382f;
+    --clay:#b5562f;
+    --clay-lt:#d0764f;
+    --ink:#17211d;
+    --ink-soft:#4a5751;
+    --ink-mute:#7c877f;
+    --line:rgba(23,33,29,.14);
+    --line-2:rgba(23,33,29,.3);
+    --sans:"Archivo","Helvetica Neue",Arial,sans-serif;
+    --serif:"Instrument Serif",Georgia,serif;
+    --pad:clamp(1.15rem,3.4vw,3.6rem);
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+  body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--sans);font-size:clamp(.97rem,.3vw + .88rem,1.03rem);line-height:1.62;-webkit-font-smoothing:antialiased}
+  img{display:block;max-width:100%}
+  a{color:inherit}
+  h1,h2,h3,h4{font-family:var(--serif);font-weight:400;margin:0;line-height:1.04;letter-spacing:-.01em}
+  p{margin:0}
+  .wrap{max-width:82rem;margin-inline:auto;padding-inline:var(--pad)}
+  .label{font-size:.66rem;letter-spacing:.2em;text-transform:uppercase;font-weight:600;color:var(--ink-mute)}
+  .skip{position:absolute;left:-9999px}
+  .skip:focus{left:1rem;top:1rem;z-index:99;background:var(--forest);color:var(--cream);padding:.7rem 1rem;font-size:.8rem}
+
+  /* header */
+  .topbar{position:sticky;top:0;z-index:50;background:var(--cream);border-bottom:1px solid var(--line-2)}
+  .topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:1.5rem;padding-block:.75rem}
+  .brand{display:flex;align-items:center;gap:.65rem;text-decoration:none}
+  .brand svg{width:32px;height:32px;flex:none}
+  .brand b{font-family:var(--serif);font-weight:400;font-size:1.35rem;letter-spacing:.01em;line-height:1}
+  .brand small{display:block;font-size:.5rem;letter-spacing:.3em;text-transform:uppercase;color:var(--ink-mute);margin-top:.32rem;font-weight:600}
+  .nav{display:flex;align-items:center;gap:1.4rem}
+  .nav ul{display:flex;gap:1.35rem;list-style:none;margin:0;padding:0}
+  .nav a{font-size:.83rem;font-weight:500;text-decoration:none;color:var(--ink-soft);position:relative}
+  .nav a:hover,.nav a:focus-visible{color:var(--forest)}
+  .nav a:hover::after{content:"";position:absolute;left:0;right:0;bottom:-.35rem;height:1px;background:var(--clay)}
+  .btn{display:inline-block;font:inherit;font-size:.78rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;background:var(--forest);color:var(--cream);border:1px solid var(--forest);padding:.72rem 1.15rem;cursor:pointer;transition:background .18s,color .18s}
+  .btn:hover,.btn:focus-visible{background:var(--clay);border-color:var(--clay);color:#fff}
+  .btn.ghost{background:transparent;color:var(--forest);border-color:var(--line-2)}
+  .btn.ghost:hover{background:var(--forest);color:var(--cream);border-color:var(--forest)}
+  .burger{display:none;background:none;border:1px solid var(--line-2);padding:.5rem .65rem;font:inherit;font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;font-weight:600;color:var(--ink);cursor:pointer}
+
+  /* hero */
+  .hero{padding-block:clamp(2rem,4.5vw,3.6rem) clamp(1.5rem,3vw,2.4rem)}
+  .hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(1.6rem,4vw,3.6rem);align-items:center}
+  .hero h1{font-size:clamp(2.6rem,6vw,5.1rem);margin:.7rem 0 1.1rem;max-width:14ch}
+  .hero h1 em{font-style:italic;color:var(--clay)}
+  .hero p{max-width:44ch;color:var(--ink-soft)}
+  .hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.6rem}
+  .shots{display:grid;grid-template-columns:1fr .62fr;grid-template-rows:auto auto;gap:.7rem;align-items:start}
+  .shots figure{margin:0;overflow:hidden;background:var(--cream-2)}
+  .shots img{width:100%;height:100%;object-fit:cover}
+  .shots .big{grid-row:1/3;aspect-ratio:3/4}
+  .shots .small{aspect-ratio:4/3}
+  .shots figcaption{font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-mute);padding:.45rem .1rem 0}
+
+  /* stats */
+  .stats{border-top:1px solid var(--line-2);border-bottom:1px solid var(--line-2)}
+  .stats .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem;padding-block:1.1rem}
+  .stat b{display:block;font-family:var(--serif);font-size:1.7rem;font-weight:400;line-height:1}
+  .stat span{font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-mute)}
+
+  /* filter bar */
+  .filters{position:sticky;top:4.5rem;z-index:40;background:var(--cream);border-bottom:1px solid var(--line)}
+  .filters .wrap{display:flex;flex-wrap:wrap;gap:.5rem 1.4rem;align-items:center;padding-block:.7rem}
+  .chips{display:flex;gap:.4rem;flex-wrap:wrap;list-style:none;margin:0;padding:0}
+  .chip{font:inherit;font-size:.78rem;font-weight:500;background:transparent;border:1px solid var(--line-2);color:var(--ink-soft);padding:.38rem .8rem;cursor:pointer;transition:all .16s}
+  .chip:hover{border-color:var(--forest);color:var(--forest)}
+  .chip[aria-pressed="true"]{background:var(--forest);border-color:var(--forest);color:var(--cream)}
+  .filters .divider{width:1px;height:1.4rem;background:var(--line-2)}
+  .count{margin-left:auto;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-mute)}
+
+  /* listings */
+  .listings{padding-block:clamp(1.8rem,3.5vw,3rem)}
+  .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(1rem,2.4vw,2rem)}
+  .card{border:1px solid var(--line);background:#fbf8f1;display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s}
+  .card[hidden]{display:none}
+  .card:hover{transform:translateY(-2px);box-shadow:0 18px 30px -24px rgba(14,42,36,.5)}
+  .card-media{position:relative;overflow:hidden;aspect-ratio:16/10;background:var(--cream-2)}
+  .card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+  .card:hover .card-media img{transform:scale(1.035)}
+  .card-tag{position:absolute;left:.7rem;top:.7rem;background:rgba(246,242,232,.94);color:var(--forest);font-size:.6rem;letter-spacing:.16em;text-transform:uppercase;font-weight:600;padding:.3rem .55rem}
+  .card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+  .card-price{font-family:var(--serif);font-size:1.6rem;line-height:1}
+  .card-price small{font-family:var(--sans);font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-mute);margin-left:.35rem}
+  .card h3{font-size:1.32rem;line-height:1.15}
+  .card-area{font-size:.74rem;letter-spacing:.13em;text-transform:uppercase;color:var(--clay);font-weight:600}
+  .specs{display:flex;flex-wrap:wrap;gap:.35rem 1rem;list-style:none;margin:.15rem 0 0;padding:.7rem 0 0;border-top:1px solid var(--line);font-size:.82rem;color:var(--ink-soft)}
+  .specs li{display:flex;gap:.3rem;align-items:baseline}
+  .specs b{font-weight:600;color:var(--ink)}
+  .card-cta{margin-top:auto;padding-top:.9rem}
+  .card-cta button{font:inherit;font-size:.74rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;background:none;border:0;border-bottom:1px solid var(--forest);padding:0 0 .18rem;color:var(--forest);cursor:pointer}
+  .card-cta button:hover{color:var(--clay);border-color:var(--clay)}
+  .empty{grid-column:1/-1;padding:3rem 1rem;text-align:center;color:var(--ink-mute);border:1px dashed var(--line-2)}
+
+  /* process */
+  .process{background:var(--forest);color:#e9e3d3;padding-block:clamp(2.4rem,4.5vw,4rem);scroll-margin-top:7rem}
+  .process .wrap{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:clamp(1.4rem,3vw,3rem)}
+  .process h2{font-size:clamp(1.9rem,3.4vw,2.9rem);color:#f4efe2}
+  .process .label{color:#8fa79c}
+  .process ol{list-style:none;margin:0;padding:0;display:grid;gap:1.2rem}
+  .process li{display:grid;grid-template-columns:2.2rem 1fr;gap:1rem;border-top:1px solid rgba(233,227,211,.22);padding-top:.9rem}
+  .process .n{font-family:var(--serif);font-size:1.3rem;color:var(--clay-lt)}
+  .process h3{font-size:1.15rem;font-family:var(--sans);font-weight:600;letter-spacing:.01em;margin-bottom:.2rem;color:#f4efe2}
+  .process p{font-size:.92rem;color:#c3cec7}
+
+  /* areas */
+  .areas{padding-block:clamp(2rem,4vw,3.4rem)}
+  .areas-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.4rem;margin-top:1.6rem}
+  .area{border-top:2px solid var(--forest);padding-top:.8rem}
+  .area h3{font-size:1.25rem;margin-bottom:.35rem}
+  .area p{font-size:.86rem;color:var(--ink-soft)}
+  .area span{display:block;margin-top:.5rem;font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--clay);font-weight:600}
+
+  /* form */
+  .viewing{background:var(--cream-2);border-top:1px solid var(--line-2);padding-block:clamp(2.4rem,4.5vw,4rem);scroll-margin-top:7rem}
+  .viewing .wrap{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(1.6rem,4vw,3.4rem)}
+  .viewing h2{font-size:clamp(2rem,3.6vw,3.1rem);margin-bottom:.7rem}
+  .viewing .lead{color:var(--ink-soft);max-width:36ch}
+  .viewing dl{margin:1.8rem 0 0;display:grid;gap:1rem}
+  .viewing dt{font-size:.64rem;letter-spacing:.18em;text-transform:uppercase;color:var(--ink-mute);font-weight:600}
+  .viewing dd{margin:.15rem 0 0;font-family:var(--serif);font-size:1.15rem}
+  form{display:grid;gap:1rem}
+  .row2{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+  .field{display:grid;gap:.32rem}
+  .field label{font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;font-weight:600;color:var(--ink-mute)}
+  .field input,.field select,.field textarea{font:inherit;font-size:.96rem;color:var(--ink);background:#fdfbf6;border:1px solid var(--line-2);border-radius:0;padding:.72rem .8rem;width:100%}
+  .field select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,#4a5751 50%),linear-gradient(135deg,#4a5751 50%,transparent 50%);background-position:calc(100% - 17px) 51%,calc(100% - 12px) 51%;background-size:5px 5px,5px 5px;background-repeat:no-repeat}
+  .field textarea{min-height:5.5rem;resize:vertical}
+  .field input:focus-visible,.field select:focus-visible,.field textarea:focus-visible{outline:2px solid var(--clay);outline-offset:1px}
+  .field .err{font-size:.76rem;color:#a4401d;min-height:0}
+  .field.invalid input,.field.invalid select,.field.invalid textarea{border-color:#c2542c;background:#fdf1ec}
+  .form-foot{display:flex;align-items:center;gap:1.2rem;flex-wrap:wrap}
+  .form-note{font-size:.74rem;color:var(--ink-mute);max-width:40ch}
+  .done{border:1px solid var(--forest);background:#fbf8f1;padding:1.5rem}
+  .done h3{font-size:1.55rem;margin-bottom:.4rem}
+  .done p{color:var(--ink-soft);font-size:.93rem}
+  .done[hidden]{display:none}
+
+  /* footer */
+  .site-footer{background:var(--forest);color:#b9c6bf;font-size:.83rem}
+  .site-footer .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr) minmax(0,.7fr);gap:2rem;padding-block:2.6rem 1.2rem}
+  .site-footer b{font-family:var(--serif);font-weight:400;font-size:1.25rem;color:#f0ebdd;display:block;margin-bottom:.5rem}
+  .site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem}
+  .site-footer a{text-decoration:none}
+  .site-footer a:hover{color:#f0ebdd;text-decoration:underline}
+  .site-footer .label{color:#8fa79c}
+  .legal{grid-column:1/-1;border-top:1px solid rgba(233,227,211,.2);margin-top:.8rem;padding-top:1rem;display:grid;gap:.35rem}
+  .legal p{font-size:.76rem;color:#93a49c;max-width:80ch}
+
+  @media (max-width:980px){
+    .hero .wrap,.process .wrap,.viewing .wrap{grid-template-columns:1fr}
+    .areas-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .stats .wrap{grid-template-columns:repeat(2,minmax(0,1fr));gap:1.2rem 1rem}
+  }
+  @media (max-width:820px){
+    .nav{position:absolute;top:100%;left:0;right:0;background:var(--cream);border-bottom:1px solid var(--line-2);display:none;padding:1rem var(--pad) 1.4rem;box-shadow:0 16px 22px -22px rgba(0,0,0,.6)}
+    .nav.open{display:block}
+    .nav ul{flex-direction:column;gap:0}
+    .nav li{border-bottom:1px solid var(--line)}
+    .nav a{display:block;padding:.8rem 0}
+    .nav .btn{margin-top:1rem}
+    .burger{display:block}
+    .topbar{position:relative}
+    .filters{position:static}
+    .grid{grid-template-columns:1fr}
+    .site-footer .wrap{grid-template-columns:1fr 1fr}
+    .site-footer > .wrap > div:first-child{grid-column:1/-1}
+  }
+  @media (max-width:560px){
+    .row2{grid-template-columns:1fr}
+    .shots{grid-template-columns:1fr 1fr}
+    .shots figure:nth-of-type(3){display:none}
+    .shots .big{grid-row:auto;aspect-ratio:1/1}
+    .shots .small{aspect-ratio:1/1}
+    .chips{gap:.35rem}
+    .chip{font-size:.74rem;padding:.34rem .62rem}
+    .count{margin-left:0;width:100%}
+    .filters .divider{display:none}
+    .areas-grid{grid-template-columns:1fr}
+    .site-footer .wrap{grid-template-columns:1fr}
+    .card-price{font-size:1.4rem}
+  }
+
+  .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+  .langlink{flex:none;white-space:nowrap;font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;font-weight:600;color:var(--forest);text-decoration:none;border:1px solid var(--line-2);padding:.5rem .7rem}
+  .nav{margin-inline-start:auto}
+  .langlink:hover{border-color:var(--forest)}
+  .demo-note{margin:0 0 .9rem;padding:.7rem .8rem;border:1px solid rgba(181,86,47,.45);background:rgba(181,86,47,.07);font-size:.78rem;line-height:1.5;color:#5d2f18}
+  .demo-note b{font-weight:600}
+  /* listing detail */
+  .card-open{position:absolute;inset:0;border:0;background:transparent;cursor:pointer;padding:0}
+  .card-open:focus-visible{outline:2px solid var(--clay);outline-offset:-4px}
+  .card h3 .open-link{font:inherit;color:inherit;background:none;border:0;padding:0;text-align:start;cursor:pointer}
+  .card h3 .open-link:hover{color:var(--clay)}
+  .pd{position:fixed;inset:0;z-index:120;display:grid;place-items:center;padding:clamp(.5rem,2vw,2rem)}
+  .pd[hidden]{display:none}
+  .pd__scrim{position:absolute;inset:0;background:rgba(14,42,36,.62)}
+  .pd__panel{position:relative;background:var(--cream);width:min(62rem,100%);max-height:92vh;overflow:hidden;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);grid-template-rows:auto minmax(0,1fr);border:1px solid var(--line);animation:pdIn .22s ease both}
+  @keyframes pdIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+  .pd__close{grid-column:1/-1;grid-row:1;justify-self:end;margin:.55rem .55rem 0;z-index:2;width:2.3rem;height:2.3rem;border-radius:50%;border:1px solid var(--line-2);background:rgba(246,242,232,.96);font-size:1.15rem;line-height:1;cursor:pointer;color:var(--ink)}
+  .pd__close:hover{border-color:var(--forest);color:var(--forest)}
+  .pd__gallery{grid-row:2;display:flex;flex-direction:column;gap:.5rem;padding:.8rem;background:var(--cream-2);overflow:auto;min-height:0}
+  .pd__main{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;display:block;background:var(--cream-2)}
+  .pd__thumbs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.5rem}
+  .pd__thumbs button{padding:0;border:1px solid transparent;background:none;cursor:pointer}
+  .pd__thumbs img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
+  .pd__thumbs button[aria-current="true"]{border-color:var(--forest)}
+  .pd__body{grid-row:2;padding:clamp(1rem,2vw,1.7rem);display:flex;flex-direction:column;gap:.55rem;overflow:auto;min-height:0}
+  .pd__body h2{font-size:clamp(1.5rem,2.6vw,2.1rem);line-height:1.1;margin:.1rem 0 .2rem}
+  .pd__price{font-family:var(--serif);font-size:1.7rem;line-height:1}
+  .pd__price small{font-family:var(--sans);font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-mute);margin-inline-start:.4rem}
+  .pd__desc{font-size:.9rem;color:var(--ink-soft);margin:.2rem 0}
+  .pd__facts{display:grid;grid-template-columns:1fr 1fr;gap:.55rem .9rem;margin:.3rem 0;font-size:.8rem}
+  .pd__facts div{border-top:1px solid var(--line-2);padding-top:.35rem}
+  .pd__facts dt{font-size:.58rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-mute)}
+  .pd__facts dd{margin:.15rem 0 0;font-weight:500}
+  .pd__note{font-size:.82rem;color:var(--ink-soft);border-inline-start:2px solid var(--clay);padding-inline-start:.7rem;margin:.3rem 0 0}
+  .pd__actions{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:auto;padding-top:1rem}
+  body.pd-open{overflow:hidden}
+  @media (max-width:820px){
+    .filters{position:static}
+    .pd__panel{grid-template-columns:1fr;grid-template-rows:auto auto auto;max-height:94vh;overflow:auto}
+    .pd__gallery,.pd__body{overflow:visible}
+    .pd__main{aspect-ratio:16/10}
+    .pd__facts{grid-template-columns:1fr 1fr}
+  }
+  @media (prefers-reduced-motion:reduce){.pd__panel{animation:none}}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+</style>
+<link rel="alternate" hreflang="en" href="https://fatimashaheen30.github.io/wajha-properties/">
+<link rel="alternate" hreflang="ar" href="https://fatimashaheen30.github.io/wajha-properties/ar/">
+<style>
+[dir="rtl"]{--serif:"Amiri",Georgia,serif;--sans:"IBM Plex Sans Arabic","Archivo",sans-serif}
+[dir="rtl"] body{letter-spacing:0}
+[dir="rtl"] .label,[dir="rtl"] .card-tag,[dir="rtl"] .count,[dir="rtl"] .card-area,[dir="rtl"] .stat span,[dir="rtl"] .brand small,[dir="rtl"] .pd__facts dt,[dir="rtl"] .card-price small,[dir="rtl"] .btn,[dir="rtl"] .langlink,[dir="rtl"] .chip{letter-spacing:0;text-transform:none}
+[dir="rtl"] h1,[dir="rtl"] h2,[dir="rtl"] h3{letter-spacing:0}
+[dir="rtl"] h1{line-height:1.25}
+[dir="rtl"] .skip{left:auto;right:-9999px}
+[dir="rtl"] .skip:focus{right:1rem;left:auto}
+[dir="rtl"] a[href^="tel:"]{direction:ltr;unicode-bidi:isolate;display:inline-block}
+[dir="rtl"] .card-price small{margin-left:0;margin-right:.35rem}
+[dir="rtl"] .nav a:hover::after{left:0;right:0}
+</style>
+</head>
+<body id="top">
+<a class="skip" href="#main">تخطَّ إلى المحتوى</a>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="وجهة العقارية، الصفحة الرئيسية">
+      <svg viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+        <path d="M20 5.5 34.5 17v16.5h-29V17z" fill="none" stroke="#0e2a24" stroke-width="1.8" stroke-linejoin="round"/>
+        <path d="M15.5 33.5V24h9v9.5" fill="none" stroke="#b5562f" stroke-width="1.8"/>
+        <path d="M11 20.5h5v4h-5zM24 20.5h5v4h-5z" fill="#0e2a24" opacity=".55"/>
+      </svg>
+      <span><b>وجهة</b><small>العقارية · القاهرة</small></span>
+    </a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="nav">القائمة</button>
+    <nav class="nav" id="nav" aria-label="التنقل الرئيسي">
+      <ul>
+        <li><a href="#listings">الوحدات</a></li>
+        <li><a href="#process">كيف تسير المعاينة</a></li>
+        <li><a href="#areas">المناطق</a></li>
+        <li><a href="#viewing">تواصل</a></li>
+      </ul>
+      <a class="btn" href="#viewing">احجز معاينة</a>
+    </nav>
+    <a class="langlink" href="../index.html" hreflang="en" lang="en">EN</a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <p class="label">المعادي · الزمالك · القاهرة الجديدة · الشيخ زايد</p>
+        <h1>كل وحدة تعرض <em>السعر</em> والدور.</h1>
+        <p>نحن وكالة صغيرة بقائمة قصيرة. ست شقق وفيلات في دفاترنا هذا الأسبوع، كل واحدة زرناها وقسناها وصورناها بأنفسنا، والسعر والمساحة معلنة قبل أن تتصل.</p>
+        <div class="hero-actions">
+          <a class="btn" href="#listings">شاهد الست</a>
+          <a class="btn ghost" href="#viewing">احجز معاينة</a>
+        </div>
+      </div>
+      <div class="shots">
+        <figure class="big">
+          <img src="https://images.pexels.com/photos/7587783/pexels-photo-7587783.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=900" alt="صالة مشرقة بكنبة رمادية طويلة وطاولة منخفضة ونافذة عريضة." loading="eager" decoding="async" width="900" height="1200">
+        </figure>
+        <figure class="small">
+          <img src="https://images.pexels.com/photos/16696093/pexels-photo-16696093/free-photo-of-palm-trees-in-front-of-a-luxurious-residential-building-with-carved-details.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=700" alt="واجهة منقوشة لمبنى سكني خلف نخيل." loading="eager" decoding="async" width="700" height="525">
+        </figure>
+        <figure class="small">
+          <img src="https://images.pexels.com/photos/33217410/pexels-photo-33217410/free-photo-of-urban-high-rise-apartments-in-cairo-egypt.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=700" alt="عمارات في القاهرة من الأسفل في سماء مشرقة." loading="lazy" decoding="async" width="700" height="525">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="stats" aria-label="Agency at a glance">
+    <div class="wrap">
+      <div class="stat"><b>6</b><span>وحدات معروضة</span></div>
+      <div class="stat"><b>4</b><span>أحياء</span></div>
+      <div class="stat"><b>7</b><span>أيام معاينة</span></div>
+      <div class="stat"><b>1</b><span>مسؤول لكل ملف</span></div>
+    </div>
+  </section>
+
+  <section class="listings" id="listings">
+    <div class="filters">
+      <div class="wrap">
+        <ul class="chips" role="group" aria-label="تصفية حسب المنطقة">
+          <li><button class="chip" data-filter="area" data-value="all" aria-pressed="true">كل المناطق</button></li>
+          <li><button class="chip" data-filter="area" data-value="maadi" aria-pressed="false">المعادي</button></li>
+          <li><button class="chip" data-filter="area" data-value="zamalek" aria-pressed="false">الزمالك</button></li>
+          <li><button class="chip" data-filter="area" data-value="new-cairo" aria-pressed="false">القاهرة الجديدة</button></li>
+          <li><button class="chip" data-filter="area" data-value="sheikh-zayed" aria-pressed="false">الشيخ زايد</button></li>
+        </ul>
+        <span class="divider" aria-hidden="true"></span>
+        <ul class="chips" role="group" aria-label="تصفية حسب النوع">
+          <li><button class="chip" data-filter="type" data-value="all" aria-pressed="true">أي نوع</button></li>
+          <li><button class="chip" data-filter="type" data-value="flat" aria-pressed="false">شقة</button></li>
+          <li><button class="chip" data-filter="type" data-value="duplex" aria-pressed="false">دوبلكس</button></li>
+          <li><button class="chip" data-filter="type" data-value="villa" aria-pressed="false">فيلا</button></li>
+        </ul>
+        <span class="divider" aria-hidden="true"></span>
+        <ul class="chips" role="group" aria-label="تصفية حسب عدد الغرف">
+          <li><button class="chip" data-filter="beds" data-value="all" aria-pressed="true">أي عدد غرف</button></li>
+          <li><button class="chip" data-filter="beds" data-value="2" aria-pressed="false">غرفتان</button></li>
+          <li><button class="chip" data-filter="beds" data-value="3" aria-pressed="false">3 غرف</button></li>
+          <li><button class="chip" data-filter="beds" data-value="4" aria-pressed="false">4 غرف</button></li>
+        </ul>
+        <span class="divider" aria-hidden="true"></span>
+        <ul class="chips" role="group" aria-label="تصفية حسب الميزانية">
+          <li><button class="chip" data-filter="budget" data-value="all" aria-pressed="true">أي ميزانية</button></li>
+          <li><button class="chip" data-filter="budget" data-value="lt10" aria-pressed="false">أقل من 10 مليون</button></li>
+          <li><button class="chip" data-filter="budget" data-value="10-20" aria-pressed="false">10–20 مليون</button></li>
+          <li><button class="chip" data-filter="budget" data-value="gt20" aria-pressed="false">أكثر من 20 مليون</button></li>
+        </ul>
+        <p class="count" id="count" aria-live="polite">عرض 6 من 6 وحدات</p>
+      </div>
+    </div>
+    <div class="wrap" style="padding-top:1.6rem">
+      <div class="grid" id="grid">
+
+        <article class="card" data-area="maadi" data-type="flat" data-title="Sharia 9 rooftop flat" data-id="l1" data-beds="3" data-price="8400000">
+          <div class="card-media">
+            <button class="card-open" type="button" data-open="l1"><span class="sr-only">افتح تفاصيل الوحدة</span></button>
+            <img src="https://images.pexels.com/photos/30386991/pexels-photo-30386991.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=900" alt="كنبة كحلية بوسائد في غرفة مشمسة برفوف مفتوحة." loading="lazy" decoding="async" width="900" height="563">
+            <span class="card-tag">سطح</span>
+          </div>
+          <div class="card-body">
+            <p class="card-area">المعادي · دجلة</p>
+            <h3><button class="open-link" type="button" data-open="l1">شقة بسطح في شارع 9</button></h3>
+            <p class="card-price">8,400,000 ج.م<small>الدور الثالث</small></p>
+            <ul class="specs">
+              <li><b>3</b> غرف</li><li><b>2</b> حمام</li><li><b>168</b> م²</li><li><b>سطح</b> 40 م²</li>
+            </ul>
+            <div class="card-cta"><button type="button" data-book="Sharia 9 rooftop flat">اطلب معاينة</button></div>
+          </div>
+        </article>
+
+        <article class="card" data-area="zamalek" data-type="flat" data-title="Nile-side flat, Zamalek" data-id="l2" data-beds="3" data-price="14200000">
+          <div class="card-media">
+            <button class="card-open" type="button" data-open="l2"><span class="sr-only">افتح تفاصيل الوحدة</span></button>
+            <img src="https://images.pexels.com/photos/6580396/pexels-photo-6580396.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=900" alt="A green velvet sofa, a layered rug and a warm floor lamp." loading="lazy" decoding="async" width="900" height="563">
+            <span class="card-tag">على النيل</span>
+          </div>
+          <div class="card-body">
+            <p class="card-area">الزمالك · شارع البرازيل</p>
+            <h3><button class="open-link" type="button" data-open="l2">شقة على النيل، الزمالك</button></h3>
+            <p class="card-price">14,200,000 ج.م<small>الدور الخامس</small></p>
+            <ul class="specs">
+              <li><b>2</b> غرف</li><li><b>2</b> حمام</li><li><b>141</b> م²</li><li><b>أسانسير</b> يوجد</li>
+            </ul>
+            <div class="card-cta"><button type="button" data-book="Nile-side flat, Zamalek">اطلب معاينة</button></div>
+          </div>
+        </article>
+
+        <article class="card" data-area="new-cairo" data-type="duplex" data-title="Garden duplex with a courtyard" data-id="l3" data-beds="3" data-price="11600000">
+          <div class="card-media">
+            <button class="card-open" type="button" data-open="l3"><span class="sr-only">افتح تفاصيل الوحدة</span></button>
+            <img src="https://images.pexels.com/photos/6480208/pexels-photo-6480208.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=900" alt="A minimal living room with a dark sofa, a round mirror and a low table." loading="lazy" decoding="async" width="900" height="563">
+            <span class="card-tag">فناء</span>
+          </div>
+          <div class="card-body">
+            <p class="card-area">القاهرة الجديدة · التجمع الخامس</p>
+            <h3><button class="open-link" type="button" data-open="l3">دوبلكس بحديقة وفناء</button></h3>
+            <p class="card-price">11,600,000 ج.م<small>الأرضي والأول</small></p>
+            <ul class="specs">
+              <li><b>4</b> غرف</li><li><b>3</b> حمام</li><li><b>240</b> م²</li><li><b>حديقة</b> 65 م²</li>
+            </ul>
+            <div class="card-cta"><button type="button" data-book="Garden duplex with a courtyard">اطلب معاينة</button></div>
+          </div>
+        </article>
+
+        <article class="card" data-area="sheikh-zayed" data-type="villa" data-title="Palm-lined villa, Sheikh Zayed" data-id="l4" data-beds="4" data-price="22500000">
+          <div class="card-media">
+            <button class="card-open" type="button" data-open="l4"><span class="sr-only">افتح تفاصيل الوحدة</span></button>
+            <img src="https://images.pexels.com/photos/34308453/pexels-photo-34308453/free-photo-of-modern-urban-apartment-complex-with-green-park.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=900" alt="A low-rise apartment complex with lawns and a walkway between the blocks." loading="lazy" decoding="async" width="900" height="563">
+            <span class="card-tag">مستقلة</span>
+          </div>
+          <div class="card-body">
+            <p class="card-area">الشيخ زايد · بيفرلي هيلز</p>
+            <h3><button class="open-link" type="button" data-open="l4">فيلا بين النخيل، الشيخ زايد</button></h3>
+            <p class="card-price">22,500,000 ج.م<small>دوران</small></p>
+            <ul class="specs">
+              <li><b>5</b> غرف</li><li><b>4</b> حمام</li><li><b>410</b> م²</li><li><b>الأرض</b> 600 م²</li>
+            </ul>
+            <div class="card-cta"><button type="button" data-book="Palm-lined villa, Sheikh Zayed">اطلب معاينة</button></div>
+          </div>
+        </article>
+
+        <article class="card" data-area="maadi" data-type="flat" data-title="Two-bedroom on a quiet street" data-id="l5" data-beds="2" data-price="6950000">
+          <div class="card-media">
+            <button class="card-open" type="button" data-open="l5"><span class="sr-only">افتح تفاصيل الوحدة</span></button>
+            <img src="https://images.pexels.com/photos/6489117/pexels-photo-6489117.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=900" alt="A living room with a television, a cupboard and a patterned rug." loading="lazy" decoding="async" width="900" height="563">
+            <span class="card-tag">شارع هادئ</span>
+          </div>
+          <div class="card-body">
+            <p class="card-area">المعادي · السرايات</p>
+            <h3><button class="open-link" type="button" data-open="l5">شقة بغرفتين في شارع هادئ</button></h3>
+            <p class="card-price">6,950,000 ج.م<small>الدور الثاني</small></p>
+            <ul class="specs">
+              <li><b>2</b> غرف</li><li><b>1</b> حمام</li><li><b>112</b> م²</li><li><b>سنة البناء</b> 1998</li>
+            </ul>
+            <div class="card-cta"><button type="button" data-book="Two-bedroom on a quiet street">اطلب معاينة</button></div>
+          </div>
+        </article>
+
+        <article class="card" data-area="new-cairo" data-type="flat" data-title="Corner flat with a study" data-id="l6" data-beds="3" data-price="9300000">
+          <div class="card-media">
+            <button class="card-open" type="button" data-open="l6"><span class="sr-only">افتح تفاصيل الوحدة</span></button>
+            <img src="https://images.pexels.com/photos/8089172/pexels-photo-8089172.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=900" alt="مطبخ مفتوح وصالة بكنبة رمادية طويلة." loading="lazy" decoding="async" width="900" height="563">
+            <span class="card-tag">ناصية</span>
+          </div>
+          <div class="card-body">
+            <p class="card-area">القاهرة الجديدة · الرحاب</p>
+            <h3><button class="open-link" type="button" data-open="l6">شقة ناصية بمكتب</button></h3>
+            <p class="card-price">9,300,000 ج.م<small>الدور الرابع</small></p>
+            <ul class="specs">
+              <li><b>3</b> غرف</li><li><b>2</b> حمام</li><li><b>154</b> م²</li><li><b>مكتب</b> 9 م²</li>
+            </ul>
+            <div class="card-cta"><button type="button" data-book="Corner flat with a study">اطلب معاينة</button></div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty" id="empty" hidden>لا توجد وحدة تطابق هذه التصفية. امسح أحد الفلاتر، أو اتصل بالمكتب واسأل عما سيُعرض قريباً.</p>
+    </div>
+  </section>
+
+  <section class="process" id="process">
+    <div class="wrap">
+      <div>
+        <p class="label">كيف تسير الأمور</p>
+        <h2>ثلاث زيارات، بلا ضغط، ومسؤول واحد.</h2>
+      </div>
+      <ol>
+        <li>
+          <span class="n">01</span>
+          <div><h3>تختار الوقت، ونؤكده في اليوم نفسه</h3><p>أرسل النموذج أدناه بموعدين يناسبانك. نؤكد أحدهما هاتفياً قبل نهاية يوم العمل.</p></div>
+        </li>
+        <li>
+          <span class="n">02</span>
+          <div><h3>نلقاك عند العقار، لا في مكتب</h3><p>المسؤول الذي أدرج الوحدة هو من يطوف بها معك، ومعه ورقة المساحات وأوراق العقار.</p></div>
+        </li>
+        <li>
+          <span class="n">03</span>
+          <div><h3>إن أعجبتك، تبدأ الأوراق في الأسبوع نفسه</h3><p>نعرّفك على محامٍ لفحص الملكية ونبقى على الملف حتى تنتهي التسجيلات.</p></div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="areas" id="areas">
+    <div class="wrap">
+      <p class="label">أين نعمل</p>
+      <h2 style="font-size:clamp(1.8rem,3.2vw,2.6rem);margin-top:.6rem">أربع مناطق نعرفها سيراً.</h2>
+      <div class="areas-grid">
+        <div class="area"><h3>المعادي</h3><p>شوارع مظللة ومبانٍ منخفضة ومدارس جيدة. شقق من 110 إلى 180 م²، معظمها ببلكونة تستحق الجلوس فيها.</p><a href="#listings" data-jump="maadi">شاهد الوحدتين</a></div>
+        <div class="area"><h3>الزمالك</h3><p>مبانٍ قديمة بأسقف عالية وأسانسير يعمل. الأسعار هنا ثابتة ونادراً ما تتحرك.</p><a href="#listings" data-jump="zamalek">شاهد الوحدة</a></div>
+        <div class="area"><h3>القاهرة الجديدة</h3><p>مبانٍ أحدث وكومباوندات ودوبلكسات. اسأل عن وديعة الصيانة قبل أن تغرم بحديقة.</p><a href="#listings" data-jump="new-cairo">شاهد الوحدتين</a></div>
+        <div class="area"><h3>الشيخ زايد</h3><p>مساحة وهدوء، مقابل مشوار أطول. فيلات وبيوت مستقلة، معظمها مملوك لعائلات.</p><a href="#listings" data-jump="sheikh-zayed">شاهد الوحدة</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="viewing" id="viewing">
+    <div class="wrap">
+      <div>
+        <p class="label">احجز معاينة</p>
+        <h2>قل لنا متى تستطيع الحضور.</h2>
+        <p class="lead">موعدان أفضل من موعد. نؤكد هاتفياً في يوم العمل نفسه، والمسؤول الذي يعرض عليك الوحدة هو من أدرجها.</p>
+        <dl>
+          <div><dt>المكتب</dt><dd>27 شارع 9، المعادي، القاهرة</dd></div>
+          <div><dt>المعاينات</dt><dd>السبت إلى الخميس، 10:00–19:00<br>الجمعة بترتيب مسبق</dd></div>
+          <div><dt>الهاتف</dt><dd><a href="tel:+201000000000">+20 100 000 0000</a></dd></div>
+          <div><dt>البريد</dt><dd><a href="mailto:viewings@wajha.example">viewings@wajha.example</a></dd></div>
+        </dl>
+      </div>
+      <div>
+        <form id="book" novalidate>
+          <p class="demo-note"><b>طلب تجريبي.</b> وجهة العقارية وكالة خيالية للعرض. لا يُرسل شيء، ولا يتصل أحد، ولا تخرج أي بيانات تكتبها من هذه الصفحة.</p>
+          <div class="row2">
+            <div class="field">
+              <label for="name">اسمك</label>
+              <input id="name" name="name" type="text" autocomplete="name" aria-describedby="name-err">
+              <span class="err" id="name-err" role="alert"></span>
+            </div>
+            <div class="field">
+              <label for="phone">الهاتف</label>
+              <input id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" aria-describedby="phone-err">
+              <span class="err" id="phone-err" role="alert"></span>
+            </div>
+          </div>
+          <div class="field">
+            <label for="property">أي وحدة؟</label>
+            <select id="property" name="property" aria-describedby="property-err">
+              <option value="">اختر وحدة</option>
+              <option>Sharia 9 rooftop flat</option>
+              <option>Nile-side flat, Zamalek</option>
+              <option>Garden duplex with a courtyard</option>
+              <option>Palm-lined villa, Sheikh Zayed</option>
+              <option>Two-bedroom on a quiet street</option>
+              <option>Corner flat with a study</option>
+              <option>لم أحدد بعد — أرسلوا لي القائمة</option>
+            </select>
+            <span class="err" id="property-err" role="alert"></span>
+          </div>
+          <div class="row2">
+            <div class="field">
+              <label for="day">اليوم المفضل</label>
+              <input id="day" name="day" type="date" aria-describedby="day-err">
+              <span class="err" id="day-err" role="alert"></span>
+            </div>
+            <div class="field">
+              <label for="slot">الفترة</label>
+              <select id="slot" name="slot" aria-describedby="slot-err">
+                <option value="">اختر فترة</option>
+                <option>10:00–12:00</option>
+                <option>12:00–14:00</option>
+                <option>14:00–16:00</option>
+                <option>16:00–19:00</option>
+              </select>
+              <span class="err" id="slot-err" role="alert"></span>
+            </div>
+          </div>
+          <div class="field">
+            <label for="notes">هل من شيء يجب أن نعرفه؟</label>
+            <textarea id="notes" name="notes" aria-describedby="notes-err"></textarea>
+            <span class="err" id="notes-err" role="alert"></span>
+          </div>
+          <div class="form-foot">
+            <button class="btn" type="submit">معاينة الطلب (تجريبي)</button>
+            <p class="form-note">هذه معاينة وليست حجزاً. لا يُرسل شيء ولا يُحفظ، ولا توجد رسوم أو مقدم في أي خطوة.</p>
+          </div>
+        </form>
+        <div class="done" id="done" hidden aria-live="polite">
+          <h3>معاينة طلب تجريبي.</h3>
+          <p id="done-text">لم يُرسل شيء ولم يتصل أي مسؤول. هذه المعاينة تبقى داخل هذه النافذة.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div>
+      <b>وجهة العقارية</b>
+      <p>شقق ودوبلكسات وفيلات في المعادي والزمالك والقاهرة الجديدة والشيخ زايد. ست وحدات في الدفاتر، كل واحدة زرناها وقسناها.</p>
+    </div>
+    <div>
+      <p class="label">تصفح</p>
+      <ul style="margin-top:.6rem">
+        <li><a href="#listings">الوحدات</a></li>
+        <li><a href="#process">كيف تسير المعاينة</a></li>
+        <li><a href="#areas">المناطق</a></li>
+        <li><a href="#viewing">احجز معاينة</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="label">المكتب</p>
+      <ul style="margin-top:.6rem">
+        <li>27 شارع 9، المعادي</li>
+        <li>القاهرة، مصر</li>
+        <li><a href="tel:+201000000000">+20 100 000 0000</a></li>
+        <li><a href="mailto:viewings@wajha.example">viewings@wajha.example</a></li>
+      </ul>
+    </div>
+    <div class="legal">
+      <p>© 2026 وجهة العقارية.</p>
+      <p>وجهة العقارية وكالة خيالية. هذه الصفحة نموذج تصميم وبرمجة ذاتي، مبني بـ HTML وCSS، تصميم وتنفيذ فاطمة شاهين. الوحدات والأسعار والمساحات وبيانات التواصل كلها افتراضية، وكل صورة هنا صورة جاهزة بديلاً عن صور حقيقية.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var burger=document.getElementById('burger'),nav=document.getElementById('nav');
+  burger.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+    burger.textContent=open?'Close':'Menu';
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&nav.classList.contains('open')){nav.classList.remove('open');burger.setAttribute('aria-expanded','false');burger.textContent='Menu';}
+  });
+
+  /* filters */
+  var state={area:'all',type:'all',beds:'all',budget:'all'};
+  var chips=[].slice.call(document.querySelectorAll('.chip'));
+  var cards=[].slice.call(document.querySelectorAll('#grid .card'));
+  var count=document.getElementById('count');
+  var empty=document.getElementById('empty');
+
+  function budgetOk(price,band){
+    if(band==='all')return true;
+    if(band==='lt10')return price<10000000;
+    if(band==='10-20')return price>=10000000&&price<=20000000;
+    if(band==='gt20')return price>20000000;
+    return true;
+  }
+  function apply(){
+    var shown=0;
+    cards.forEach(function(c){
+      var ok=(state.area==='all'||c.dataset.area===state.area)
+        &&(state.type==='all'||c.dataset.type===state.type)
+        &&(state.beds==='all'||c.dataset.beds===state.beds)
+        &&budgetOk(Number(c.dataset.price||0),state.budget);
+      c.hidden=!ok;
+      if(ok)shown++;
+    });
+    count.textContent='عرض '+shown+' من '+cards.length+' وحدات';
+    empty.hidden=shown!==0;
+  }
+  function setGroup(group,value){
+    state[group]=value;
+    chips.filter(function(c){return c.dataset.filter===group;}).forEach(function(c){
+      c.setAttribute('aria-pressed',c.dataset.value===value?'true':'false');
+    });
+    apply();
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){setGroup(chip.dataset.filter,chip.dataset.value);});
+  });
+  [].slice.call(document.querySelectorAll('[data-jump]')).forEach(function(a){
+    a.addEventListener('click',function(){setGroup('area',a.dataset.jump);});
+  });
+
+  /* request a viewing -> prefill the form */
+  var property=document.getElementById('property');
+  [].slice.call(document.querySelectorAll('[data-book]')).forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var title=btn.dataset.book;
+      [].slice.call(property.options).forEach(function(o){if(o.value===title||o.text===title)property.selectedIndex=o.index;});
+      property.dispatchEvent(new Event('change'));
+      document.getElementById('viewing').scrollIntoView({behavior:'smooth',block:'start'});
+      setTimeout(function(){document.getElementById('name').focus({preventScroll:true});},420);
+    });
+  });
+
+  /* validation */
+  var form=document.getElementById('book'),done=document.getElementById('done'),doneText=document.getElementById('done-text');
+  function fieldOf(el){return el.closest('.field');}
+  function setError(el,msg){
+    var f=fieldOf(el),err=f.querySelector('.err');
+    if(msg){f.classList.add('invalid');el.setAttribute('aria-invalid','true');err.textContent=msg;}
+    else{f.classList.remove('invalid');el.removeAttribute('aria-invalid');err.textContent='';}
+  }
+  var today=new Date();today.setHours(0,0,0,0);
+  var rules={
+    name:function(v){return v.trim().length>=2?'':'اكتب اسمك من فضلك.';},
+    phone:function(v){return v.replace(/[^\d]/g,'').length>=8?'':'رقم يمكننا الاتصال به من فضلك.';},
+    property:function(v){return v?'':'اختر الوحدة، أو اطلب القائمة.';},
+    day:function(v){
+      if(!v)return 'اختر اليوم الذي تحب الزيارة فيه.';
+      var d=new Date(v+'T00:00:00');
+      if(isNaN(d))return 'هذا التاريخ لا يبدو صحيحاً.';
+      if(d<today)return 'هذا اليوم مضى. اختر يوماً من اليوم فصاعداً.';
+      return '';
+    },
+    slot:function(v){return v?'':'اختر فترة من ساعتين.';},
+    notes:function(){return '';}
+  };
+  Object.keys(rules).forEach(function(id){
+    var el=document.getElementById(id);
+    el.addEventListener('blur',function(){setError(el,rules[id](el.value));});
+    el.addEventListener('input',function(){if(fieldOf(el).classList.contains('invalid'))setError(el,rules[id](el.value));});
+    el.addEventListener('change',function(){setError(el,rules[id](el.value));});
+  });
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var first=null;
+    Object.keys(rules).forEach(function(id){
+      var el=document.getElementById(id),msg=rules[id](el.value);
+      setError(el,msg);
+      if(msg&&!first)first=el;
+    });
+    if(first){first.focus();return;}
+    var name=document.getElementById('name').value.trim().split(' ')[0];
+    var day=document.getElementById('day').value;
+    var slot=document.getElementById('slot').value;
+    var when=new Date(day+'T00:00:00').toLocaleDateString('ar-EG',{weekday:'long',day:'numeric',month:'long'});
+    doneText.textContent='لم يُرسل شيء. لو كان الطلب حقيقياً لكنا اتصلنا بـ'+name+' بخصوص '+when+'، '+slot+'. تبقى المعاينة داخل هذه النافذة.';
+    form.hidden=true;done.hidden=false;done.setAttribute('tabindex','-1');done.focus();
+  });
+
+  /* ---------- listing detail ---------- */
+  var LISTINGS={
+    l1:{where:'المعادي · دجلة',title:'شقة بسطح في شارع 9',price:'8,400,000 ج.م',sub:'الدور الثالث',
+      desc:'شقة في أعلى مبنى من التسعينيات في شارع هادئ بالمعادي، والسطح داخل البيع ومجهز كتراس. الصالة بعرض المبنى، والمطبخ مجدد في 2022، وللسطح خزان مياه ومخزن صغير.',
+      facts:[['الدور','الثالث من أربعة'],['سنة البناء','1996'],['آخر تجديد','2022'],['تراس السطح','40 م²'],['أسانسير','يوجد'],['الباركينج','تصريح شارع'],['سعر المتر','50,000 ج.م'],['الصيانة','350 ج.م شهرياً']],
+      note:'السطح هو سبب الزيارة. بعد الظهر هناك هادئ، والمبنى فيه أسانسير يعمل.',
+      photos:[['30386991','pexels-photo-30386991.jpeg','كنبة كحلية بوسائد في غرفة مشمسة برفوف مفتوحة.'],
+              ['1643383','pexels-photo-1643383.jpeg','صالة طويلة بكنبة فاتحة وطاولة منخفضة ونافذة في الطرف البعيد.'],
+              ['2102587','pexels-photo-2102587.jpeg','تراس مرصوف بشجرة وسور منخفض، مفتوح على السماء.']]},
+    l2:{where:'الزمالك · شارع البرازيل',title:'شقة على النيل، الزمالك',price:'14,200,000 ج.م',sub:'الدور الخامس',
+      desc:'مبنى من الثلاثينيات بأسانسير حقيقي وسلالم حجرية عريضة. الشقة محتفظة بالباركيه الأصلي وبالنوافذ العالية على الشارع، والمطبخ والحمامان مجددون في 2021.',
+      facts:[['الدور','الخامس من سبعة'],['سنة البناء','1934'],['التشطيب','باركيه أصلي'],['البلكونة','6 م²'],['أسانسير','يوجد'],['الباركينج','مكان مغطى واحد'],['سعر المتر','74,700 ج.م'],['الصيانة','900 ج.م شهرياً']],
+      note:'أسعار الزمالك ثابتة، لكن هذه الوحدة عندنا من أكتوبر، فالمجال مفتوح للحديث عن المطبخ.',
+      photos:[['6480208','pexels-photo-6480208.jpeg','صالة عالية السقف بكنبة داكنة وطوب ظاهر ونوافذ على جهتين.'],
+              ['271624','pexels-photo-271624.jpeg','غرفة نوم مشرقة بسرير منخفض ونافذة بستائر خفيفة.'],
+              ['323780','pexels-photo-323780.jpeg','مبنى سكني حديث من الشارع وقت الغروب.']]},
+    l3:{where:'القاهرة الجديدة · التجمع الخامس',title:'دوبلكس بحديقة وفناء',price:'11,600,000 ج.م',sub:'الأرضي والأول',
+      desc:'الدور الأرضي والأول في مبنى من ست وحدات في التجمع الخامس، بفناء خاص في الأرضي وتراس متصل بغرفة النوم الرئيسية. التسليم كان 2019 والتشطيب ما زال تشطيب المطور.',
+      facts:[['الأدوار','الأرضي والأول'],['سنة البناء','2019'],['الفناء','55 م²'],['التراس','12 م²'],['أسانسير','يوجد'],['الباركينج','جراج، مكان واحد'],['سعر المتر','55,200 ج.م'],['الصيانة','1,200 ج.م شهرياً']],
+      note:'اسأل عن وديعة الصيانة قبل أن تغرم بالفناء: هي الأعلى في قائمتنا.',
+      photos:[['34308453','pexels-photo-34308453/free-photo-of-modern-urban-apartment-complex-with-green-park.jpeg','مبنى سكني حديث بجوار حديقة خضراء.'],
+              ['1571460','pexels-photo-1571460.jpeg','صالة بسلم داخلي وكنبة على سجادة فاتحة.'],
+              ['2724749','pexels-photo-2724749.jpeg','مطبخ أبيض بجزيرة ورفوف مفتوحة.']]},
+    l4:{where:'الشيخ زايد · بيفرلي هيلز',title:'فيلا بين النخيل، الشيخ زايد',price:'22,500,000 ج.م',sub:'دوران',
+      desc:'بيت مستقل في شارع تصطف عليه النخيل في بيفرلي هيلز، دورين وسطح، وحديقة من ثلاث جهات. مملوك لعائلة منذ بنائه ولم يُؤجر أبداً.',
+      facts:[['مساحة الأرض','480 م²'],['مساحة البناء','340 م²'],['الأدوار','دوران وسطح'],['الحديقة','من ثلاث جهات'],['الباركينج','مدخل لسيارتين'],['سعر المتر','66,200 ج.م'],['الصيانة','1,800 ج.م شهرياً'],['سنة البناء','2007']],
+      note:'الحديقة قديمة ومستقرة، لا نجيل جديد. المطبخ هو الغرفة الوحيدة التي تحتاج مصروفاً.',
+      photos:[['16696093','pexels-photo-16696093/free-photo-of-palm-trees-in-front-of-a-luxurious-residential-building-with-carved-details.jpeg','واجهة منقوشة لمبنى سكني خلف نخيل.'],
+              ['7031406','pexels-photo-7031406.jpeg','فيلا حديثة بحمام سباحة وتراس مرصوف.'],
+              ['259962','pexels-photo-259962.jpeg','صالة واسعة بأرضية خشبية ونوافذ على جدار واحد.']]},
+    l5:{where:'المعادي · السرايات',title:'شقة بغرفتين في شارع هادئ',price:'6,950,000 ج.م',sub:'الدور الثاني',
+      desc:'شقة بغرفتين على شارع جانبي في السرايات، الدور الثاني في مبنى صغير بأربع شقق. البلكونة قبلي، والسطح مشترك بين الملاك الأربعة.',
+      facts:[['الدور','الثاني من أربعة'],['سنة البناء','2004'],['البلكونة','5 م²'],['أسانسير','يوجد'],['الباركينج','في الشارع'],['سعر المتر','58,900 ج.م'],['الصيانة','250 ج.م شهرياً'],['السطح','مشترك']],
+      note:'أرخص مدخل إلى السرايات هذا العام عندنا، ولا شيء يحتاج إصلاحاً قبل السكن.',
+      photos:[['6489117','pexels-photo-6489117.jpeg','غرفة نوم بسرير مرتب ونافذة بستارة.'],
+              ['1080721','pexels-photo-1080721.jpeg','مطبخ بجزيرة طويلة وإضاءة معلقة.'],
+              ['33217410','pexels-photo-33217410/free-photo-of-urban-high-rise-apartments-in-cairo-egypt.jpeg','عمارات في القاهرة من الأسفل في سماء مشرقة.']]},
+    l6:{where:'القاهرة الجديدة · الرحاب',title:'شقة ناصية بمكتب',price:'9,300,000 ج.م',sub:'الدور الرابع',
+      desc:'وحدة ناصية في الرحاب بنوافذ على جهتين، وهو نادر في هذا الكومباوند. المكتب غرفة منفصلة عن الصالة لا ركن فيها، والمطبخ مفتوح على منطقة السفرة.',
+      facts:[['الدور','الرابع من خمسة'],['سنة البناء','2015'],['المكتب','9 م²'],['البلكونة','7 م²'],['أسانسير','يوجد'],['الباركينج','مكان مغطى واحد'],['سعر المتر','60,400 ج.م'],['الصيانة','800 ج.م شهرياً']],
+      note:'الوحدات الناصية هنا تُبيع بسرعة. هذه مسعّرة بسعر آخر وحدتين.',
+      photos:[['8089172','pexels-photo-8089172.jpeg','مطبخ مفتوح وصالة بكنبة رمادية طويلة.'],
+              ['2251247','pexels-photo-2251247.jpeg','غرفة جلوس برفوف وكنبة طويلة وشاشة كبيرة.'],
+              ['6585756','pexels-photo-6585756.jpeg','غرفة نوم رمادية بسرير مرتب ومرآة دائرية.']]}
+  };
+
+  var pd=document.createElement('div');
+  pd.className='pd'; pd.id='pd'; pd.hidden=true;
+  pd.innerHTML='<div class="pd__scrim" data-close></div>'
+    +'<div class="pd__panel" role="dialog" aria-modal="true" aria-labelledby="pd-title" aria-describedby="pd-desc">'
+    +'<button class="pd__close" type="button" data-close aria-label="إغلاق تفاصيل الوحدة">&#215;</button>'
+    +'<div class="pd__gallery"><img class="pd__main" id="pd-main" alt="" width="900" height="675" decoding="async"><div class="pd__thumbs" id="pd-thumbs"></div></div>'
+    +'<div class="pd__body"><p class="card-area" id="pd-where"></p><h2 id="pd-title"></h2>'
+    +'<p class="pd__price" id="pd-price"></p><p class="pd__desc" id="pd-desc"></p>'
+    +'<dl class="pd__facts" id="pd-facts"></dl><p class="pd__note" id="pd-note"></p>'
+    +'<div class="pd__actions"><button class="btn" type="button" id="pd-book">اطلب معاينة</button>'
+    +'<button class="btn ghost" type="button" data-close>رجوع إلى القائمة</button></div></div></div>';
+  document.body.appendChild(pd);
+
+  var pdMain=document.getElementById('pd-main'), pdThumbs=document.getElementById('pd-thumbs'),
+      pdTitle=document.getElementById('pd-title'), pdWhere=document.getElementById('pd-where'),
+      pdPrice=document.getElementById('pd-price'), pdDesc=document.getElementById('pd-desc'),
+      pdFacts=document.getElementById('pd-facts'), pdNote=document.getElementById('pd-note'),
+      lastFocus=null, currentId=null;
+
+  function photoUrl(ph,w){return 'https://images.pexels.com/photos/'+ph[0]+'/'+ph[1]+'?auto=compress&cs=tinysrgb&w='+w;}
+
+  function paint(id,index){
+    var L=LISTINGS[id];
+    var ph=L.photos[index||0];
+    pdMain.src=photoUrl(ph,1200); pdMain.alt=ph[2];
+    [].slice.call(pdThumbs.children).forEach(function(b,i){b.setAttribute('aria-current',i===(index||0)?'true':'false');});
+  }
+
+  function openPD(id){
+    var L=LISTINGS[id];
+    if(!L)return;
+    currentId=id;
+    pdWhere.textContent=L.where;
+    pdTitle.textContent=L.title;
+    pdPrice.innerHTML=L.price+'<small>'+L.sub+'</small>';
+    pdDesc.textContent=L.desc;
+    pdFacts.innerHTML=L.facts.map(function(f){return '<div><dt>'+f[0]+'</dt><dd>'+f[1]+'</dd></div>';}).join('');
+    pdNote.textContent=L.note;
+    pdThumbs.innerHTML=L.photos.map(function(p,i){
+      return '<button type="button" data-shot="'+i+'" aria-current="'+(i===0?'true':'false')+'" aria-label="صورة '+(i+1)+' من '+L.photos.length+'"><img src="'+photoUrl(p,320)+'" alt=""></button>';
+    }).join('');
+    paint(id,0);
+    lastFocus=document.activeElement;
+    pd.hidden=false;
+    document.body.classList.add('pd-open');
+    pd.querySelector('.pd__close').focus();
+    if(!history.state||!history.state.pd)history.pushState({pd:id},'');
+  }
+
+  function closePD(fromPop){
+    if(pd.hidden)return;
+    pd.hidden=true;
+    document.body.classList.remove('pd-open');
+    currentId=null;
+    if(lastFocus&&lastFocus.focus)lastFocus.focus();
+    if(!fromPop&&history.state&&history.state.pd)history.back();
+  }
+
+  pdThumbs.addEventListener('click',function(e){
+    var b=e.target.closest('[data-shot]');
+    if(!b)return;
+    paint(currentId,Number(b.dataset.shot));
+  });
+  pd.addEventListener('click',function(e){
+    if(e.target.closest('[data-close]')){e.preventDefault();closePD();return;}
+    if(e.target.id==='pd-book'){
+      var L=LISTINGS[currentId];
+      closePD();
+      if(L){
+        [].slice.call(property.options).forEach(function(o){if(o.value===L.title||o.text===L.title)property.selectedIndex=o.index;});
+        property.dispatchEvent(new Event('change'));
+        document.getElementById('viewing').scrollIntoView({behavior:'smooth',block:'start'});
+        setTimeout(function(){document.getElementById('name').focus({preventScroll:true});},420);
+      }
+    }
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'&&!pd.hidden){e.preventDefault();closePD();}
+    if(e.key==='Tab'&&!pd.hidden){
+      var f=pd.querySelectorAll('button, [href], input, select, textarea');
+      if(!f.length)return;
+      var first=f[0], last=f[f.length-1];
+      if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus();}
+      else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus();}
+    }
+  });
+  window.addEventListener('popstate',function(){if(!pd.hidden)closePD(true);});
+  [].slice.call(document.querySelectorAll('[data-open]')).forEach(function(b){
+    b.addEventListener('click',function(e){e.preventDefault();e.stopPropagation();openPD(b.dataset.open);});
+  });
+  cards.forEach(function(c){
+    c.addEventListener('click',function(e){
+      if(e.target.closest('button')||e.target.closest('a'))return;
+      openPD(c.dataset.id);
+    });
+  });
+})();
+</script>
+</body>
+</html>

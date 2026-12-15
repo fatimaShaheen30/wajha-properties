@@ -227,6 +227,7 @@
   .pd__thumbs button{padding:0;border:1px solid transparent;background:none;cursor:pointer}
   .pd__thumbs img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
   .pd__thumbs button[aria-current="true"]{border-color:var(--forest)}
+  .pd__stock{font-size:.66rem;line-height:1.4;color:var(--ink-mute);margin:.1rem 0 0}
   .pd__body{grid-row:2;padding:clamp(1rem,2vw,1.7rem);display:flex;flex-direction:column;gap:.55rem;overflow:auto;min-height:0}
   .pd__body h2{font-size:clamp(1.5rem,2.6vw,2.1rem);line-height:1.1;margin:.1rem 0 .2rem}
   .pd__price{font-family:var(--serif);font-size:1.7rem;line-height:1}
@@ -757,9 +758,9 @@
       desc:'بيت مستقل في شارع تصطف عليه النخيل في بيفرلي هيلز، دورين وسطح، وحديقة من ثلاث جهات. مملوك لعائلة منذ بنائه ولم يُؤجر أبداً.',
       facts:[['مساحة الأرض','480 م²'],['مساحة البناء','340 م²'],['الأدوار','دوران وسطح'],['الحديقة','من ثلاث جهات'],['الباركينج','مدخل لسيارتين'],['سعر المتر','66,200 ج.م'],['الصيانة','1,800 ج.م شهرياً'],['سنة البناء','2007']],
       note:'الحديقة قديمة ومستقرة، لا نجيل جديد. المطبخ هو الغرفة الوحيدة التي تحتاج مصروفاً.',
-      photos:[['16696093','pexels-photo-16696093/free-photo-of-palm-trees-in-front-of-a-luxurious-residential-building-with-carved-details.jpeg','واجهة منقوشة لمبنى سكني خلف نخيل.'],
-              ['7031406','pexels-photo-7031406.jpeg','فيلا حديثة بحمام سباحة وتراس مرصوف.'],
-              ['259962','pexels-photo-259962.jpeg','صالة واسعة بأرضية خشبية ونوافذ على جدار واحد.']]},
+      photos:[['7031406','pexels-photo-7031406.jpeg','فيلا حديثة بحمام سباحة وتراس مرصوف.'],
+              ['259962','pexels-photo-259962.jpeg','صالة واسعة بأرضية خشبية ونوافذ على جدار واحد.'],
+              ['106399','pexels-photo-106399.jpeg','بيت من دورين بمدخل سيارة وحديقة أمامية.']]},
     l5:{where:'المعادي · السرايات',title:'شقة بغرفتين في شارع هادئ',price:'6,950,000 ج.م',sub:'الدور الثاني',
       desc:'شقة بغرفتين على شارع جانبي في السرايات، الدور الثاني في مبنى صغير بأربع شقق. البلكونة قبلي، والسطح مشترك بين الملاك الأربعة.',
       facts:[['الدور','الثاني من أربعة'],['سنة البناء','2004'],['البلكونة','5 م²'],['أسانسير','يوجد'],['الباركينج','في الشارع'],['سعر المتر','58,900 ج.م'],['الصيانة','250 ج.م شهرياً'],['السطح','مشترك']],
@@ -781,7 +782,7 @@
   pd.innerHTML='<div class="pd__scrim" data-close></div>'
     +'<div class="pd__panel" role="dialog" aria-modal="true" aria-labelledby="pd-title" aria-describedby="pd-desc">'
     +'<button class="pd__close" type="button" data-close aria-label="إغلاق تفاصيل الوحدة">&#215;</button>'
-    +'<div class="pd__gallery"><img class="pd__main" id="pd-main" alt="" width="900" height="675" decoding="async"><div class="pd__thumbs" id="pd-thumbs"></div></div>'
+    +'<div class="pd__gallery"><img class="pd__main" id="pd-main" alt="" width="900" height="675" decoding="async"><div class="pd__thumbs" id="pd-thumbs"></div><p class="pd__stock">الصور صور جاهزة بديلاً عن صور الوحدة. الوحدة الحقيقية تكون بصورها الخاصة.</p></div>'
     +'<div class="pd__body"><p class="card-area" id="pd-where"></p><h2 id="pd-title"></h2>'
     +'<p class="pd__price" id="pd-price"></p><p class="pd__desc" id="pd-desc"></p>'
     +'<dl class="pd__facts" id="pd-facts"></dl><p class="pd__note" id="pd-note"></p>'
